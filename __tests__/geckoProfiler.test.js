@@ -1,4 +1,8 @@
 describe('browser.geckoProfiler', () => {
+  beforeEach(() => {
+    jest.clearAllMocks();
+  });
+  
   test('stop', () => {
     expect(jest.isMockFunction(browser.geckoProfiler.stop)).toBe(true);
     browser.geckoProfiler.stop();
